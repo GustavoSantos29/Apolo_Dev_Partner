@@ -1,0 +1,5 @@
+google-generativeai
+SpeechRecognition
+edge-tts
+pygame
+pyaudio

@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+*.mp3
+cache_espera/
+.vscode/
+.idea/
+*.swp
+*.log
