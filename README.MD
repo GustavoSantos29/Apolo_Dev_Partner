@@ -34,7 +34,7 @@ sudo apt-get install python3-pyaudio portaudio19-dev ffmpeg
 ## Instalacao e Configuracao
 
 1. Clone o repositorio:
-   git clone https://github.com/SEU_USUARIO/apolo-ai.git
+   git clone https://github.com/GustavoSantos29/Apolo_Dev_Partner.git
    cd apolo-ai
 
 2. Crie e ative o Ambiente Virtual (venv):
